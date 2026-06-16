@@ -1,0 +1,282 @@
+
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+body{
+    font-family:'Poppins',sans-serif;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#0b0b0b;
+    color:white;
+}
+
+/* Navigation */
+
+nav{
+    position:sticky;
+    top:0;
+    background:#111;
+    display:flex;
+    justify-content:center;
+    gap:40px;
+    padding:18px;
+    z-index:100;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    font-weight:600;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#00e5ff;
+}
+
+/* Hero */
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:70px 10%;
+}
+
+.hero-text{
+    width:55%;
+}
+
+.hero-text h1{
+    font-size:65px;
+    margin-bottom:15px;
+}
+
+.hero-text h2{
+    color:#00e5ff;
+    font-size:40px;
+    margin-bottom:25px;
+}
+
+.intro{
+    color:#cccccc;
+    font-size:20px;
+    line-height:1.8;
+    margin-bottom:30px;
+}
+
+.details{
+    list-style:none;
+    margin-bottom:35px;
+}
+
+.details li{
+    font-size:30px;
+    margin:12px 0;
+}
+
+.buttons{
+    display:flex;
+    gap:20px;
+}
+
+.btn,
+.btn2{
+    text-decoration:none;
+    padding:14px 28px;
+    border-radius:30px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.btn{
+    background:#00e5ff;
+    color:black;
+}
+
+.btn:hover{
+    transform:translateY(-5px);
+    box-shadow:0 0 20px #00e5ff;
+}
+
+.btn2{
+    border:2px solid #00e5ff;
+    color:#00e5ff;
+}
+
+.btn2:hover{
+    background:#00e5ff;
+    color:black;
+}
+
+.hero-image{
+    width:50%;
+    display:flex;
+    justify-content:center;
+}
+
+.hero-image img{
+    width:330px;
+    height:330px;
+    object-fit:cover;
+    border-radius:50%;
+    border:5px solid #00e5ff;
+    box-shadow:0 0 35px #00e5ff;
+}
+
+/* Sections */
+
+section{
+    padding:80px 10%;
+}
+
+h2{
+    color:#00e5ff;
+    margin-bottom:25px;
+}
+
+.card{
+    background:#181818;
+    padding:50px;
+    margin:20px 0;
+    border-radius:30px;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 0 20px #00e5ff;
+}
+/* About Section */
+
+#about{
+    padding:100px 10%;
+}
+
+#about h2{
+    font-size:55px;
+    color:#00e5ff;
+    margin-bottom:20px;
+    font-weight:600;
+    letter-spacing:3px;
+    text-transform:uppercase;
+}
+
+.about-text{
+    font-size:20px;
+    line-height:2;
+    color:#ecefef;
+    max-width:900px;
+    text-align:justify;
+}
+
+
+/* Achievement Section */
+
+#achievements{
+    padding:100px 10%;
+}
+
+#achievements h2{
+    font-size:55px;
+    color:#00e5ff;
+    margin-bottom:30px;
+    font-weight:700;
+    letter-spacing:3px;
+    text-transform:uppercase;
+}
+
+#achievements ul{
+    list-style:none;
+    padding:0;
+}
+
+#achievements li{
+    font-size:18px;
+    color:#ecefef;
+    margin:20px 0;
+    padding:20px;
+    background:#181818;
+    border-radius:15px;
+    transition:0.3s;
+}
+
+#achievements li:hover{
+    transform:translateY(-5px);
+    box-shadow:0 0 20px #00e5ff;
+}
+
+/* Goals Section */
+
+#goals{
+    padding:100px 10%;
+}
+
+#goals h2{
+    font-size:55px;
+    color:#00e5ff;
+    margin-bottom:30px;
+    font-weight:700;
+    letter-spacing:3px;
+    text-transform:uppercase;
+}
+
+#goals ul{
+    list-style:none;
+    padding:0;
+}
+
+#goals li{
+    font-size:18px;
+    color:#ecefef;
+    margin:20px 0;
+    padding:20px;
+    background:#181818;
+    border-radius:15px;
+    transition:0.3s;
+    border-left:5px solid #00e5ff;
+}
+
+#goals li:hover{
+    transform:translateY(-5px);
+    box-shadow:0 0 20px #00e5ff;
+}
+
+@media (max-width:768px){
+
+    .hero{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .hero-text,
+    .hero-image{
+        width:100%;
+    }
+
+    .hero-text h1{
+        font-size:42px;
+    }
+
+    .hero-text h2{
+        font-size:28px;
+    }
+
+    .about-text,
+    #achievements li,
+    #goals li{
+        font-size:20px;
+    }
+}
